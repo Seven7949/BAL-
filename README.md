@@ -1,5 +1,10 @@
 # sol-auditor
 
+![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Tests](https://img.shields.io/badge/tests-pytest-green)
+![Domain](https://img.shields.io/badge/domain-smart%20contract%20security-6f42c1)
+
 A lightweight security scanner for Solidity smart contracts.
 
 ---
